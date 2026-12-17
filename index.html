@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f0e6">
+  <title>Happy Teachers' Day, Sir Randy!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <div class="top-note"><span class="tiny-star">✦</span> A LITTLE NOTE OF APPRECIATION <span class="tiny-star">✦</span></div>
+
+    <section class="card" aria-label="Teachers' Day greeting card">
+      <div class="tape tape-left" aria-hidden="true"></div>
+      <div class="tape tape-right" aria-hidden="true"></div>
+
+      <div class="card-header">
+        <span class="eyebrow">OCTOBER 5 · TEACHERS' DAY</span>
+        <span class="heart" aria-hidden="true">♡</span>
+      </div>
+
+      <div class="intro">
+        <div class="photo-wrap">
+          <span class="photo-spark spark-one">✦</span>
+          <img src="randy-bello.webp" alt="Instructor Randy Bello" class="teacher-photo">
+          <span class="photo-caption">our awesome instructor</span>
+          <span class="photo-spark spark-two">✧</span>
+        </div>
+
+        <div class="intro-copy">
+          <p class="script-line">To our dear</p>
+          <h1>Sir Randy<br><span>Bello</span></h1>
+          <p class="subtitle">Thank you for making every lesson matter.</p>
+          <div class="divider"><span>✦</span></div>
+          <p class="message">
+            Your patience, guidance, and dedication make a difference in every student you teach.
+            Thank you for sharing not only your knowledge, but also the encouragement to keep
+            learning, improving, and believing in what we can do.
+          </p>
+          <p class="closing">We appreciate you, Sir!</p>
+        </div>
+      </div>
+
+      <div class="bottom-strip">
+        <span>WITH GRATITUDE</span>
+        <span class="bottom-flower">✿</span>
+        <span>FROM YOUR STUDENTS</span>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button class="open-btn" id="surpriseBtn" type="button">
+        <span aria-hidden="true">✉</span> Open a little thank-you note
+      </button>
+      <button class="music-btn" id="confettiBtn" type="button" aria-label="Celebrate with confetti">✦</button>
+    </div>
+
+    <p class="hint" id="hint">A small card, with a big thank you.</p>
+
+    <section class="letter-modal" id="letterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <div class="letter-backdrop" id="closeBackdrop"></div>
+      <article class="letter">
+        <button class="close-btn" id="closeBtn" type="button" aria-label="Close note">×</button>
+        <div class="letter-icon">✉</div>
+        <p class="letter-kicker">A NOTE JUST FOR YOU</p>
+        <h2 id="letterTitle">Dear Sir Randy,</h2>
+        <p>
+          Happy Teachers' Day! Thank you for being a teacher who inspires us to learn and do
+          better. Your time, effort, and commitment inside and outside the classroom are truly
+          appreciated.
+        </p>
+        <p>
+          May you always be reminded that the lessons you share and the lives you touch leave
+          a lasting impact. We are grateful to have you as our instructor.
+        </p>
+        <p class="letter-signoff">With respect and appreciation,<br><strong>Your students ♡</strong></p>
+        <div class="letter-footer">THANK YOU FOR EVERYTHING</div>
+      </article>
+    </section>
+
+    <div class="footer">MADE WITH ♡ AND GRATITUDE</div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
