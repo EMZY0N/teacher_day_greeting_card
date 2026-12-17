@@ -1,7 +1,6 @@
 # Happy Teachers' Day, Sir Randy!
 
-LIVE VIEW: file:///C:/Users/STUDENT%20USER/Downloads/Teachers_Day_Message_Card_Sir_Randy_Bello%20(1)/index.html
-
+LIVE VIEW:  https://emzy0n.github.io/teacher_day_greeting_card/
 A personalized Teachers' Day message card dedicated to Instructor Randy Bello. The project uses HTML, CSS, and JavaScript and includes his provided photograph.
 
 ## Project files
